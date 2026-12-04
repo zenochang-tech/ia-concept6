@@ -39,9 +39,13 @@ OG_IMAGE_ALT = "Involve Asia — the affiliate marketing platform for Asia"
 LOGO = "media/brand/logo-512.png"
 
 # Internal pages: reachable for review, but noindex and kept out of the sitemap.
+# Hidden for now (Dec 2026, not needed yet): blog, bonus-campaign, fast-validation-offers. Nothing on
+# the site links to them (menu, footer and homepage Blog links point to the live involve.asia/blog/).
+# To bring one back, remove it here and restore its links.
 def is_draft(name):
     name = os.path.basename(name)
-    return name in ("traffic-validation.html", "404.html")
+    return name in ("traffic-validation.html", "404.html",
+                    "blog.html", "bonus-campaign.html", "fast-validation-offers.html")
 
 START, END = "<!-- seo:start", "<!-- seo:end -->"
 

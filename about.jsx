@@ -90,10 +90,6 @@ function CountStat({ prefix = '', value, decimals = 0, suffix = '', comma = fals
 // Figures reconciled with the homepage STAT_BAND (ia-bundle.jsx): $3.2B+ sales,
 // 1,000,000+ partners, 500+ brands, $270M+ commissions paid. Labels come from c.labels (same order).
 // Prefixes/suffixes ($, B+, M+, +) and the number locale come from c.prefixes / c.suffixes / c.numberLocale.
-/* API-NEEDED [API-04] Platform totals (About stat band)
-   Now:   fixed values below.
-   Needs: same platform-totals endpoint as the homepage stat band.
-   Full list: API-NEEDED.md */
 const ABOUT_STATS = [
   { value: 3.2, decimals: 1 },
   { value: 1000000, comma: true },

@@ -15,16 +15,12 @@ Every language (EN, TH, ID, VN) uses the same JSX files, so one API serves all f
 | API-01 | Homepage hero: "Payout Completed" card | `ia-bundle.jsx` (`HERO_PAYOUTS`) | 8 mock brands and amounts, rotated at random | Recent real payouts: brand, amount, currency, newest first (~10). **Anonymised**: no publisher names or IDs. |
 | API-02 | Homepage hero: "Sales Driven, last 30 days" | `ia-bundle.jsx` (`HeroSales`) | Fixed 15,612,881, plus a random amount every 4–6 s | Total sales in the last 30 days (USD) and a recent rate, so the counter can keep ticking between refreshes |
 | API-03 | Homepage: Live Brand Directory ("See what's live right now") | `ia-bundle.jsx` (`LIVE_BRANDS`) | 6 mock brands with made-up rates and publisher counts; the filter shuffles them | Offers per category: brand, logo, photo, max commission %, publishers promoting, "New" flag, link (~6 per category) |
-| API-04 | Platform totals: homepage stat band, For Advertisers stats, About stats, Get Started hero stats | `ia-bundle.jsx` (`STAT_BAND`), `advertisers.jsx` (`AdvStats`), `about.jsx` (`ABOUT_STATS`), `get-started.jsx` | Fixed: 1,000,000+ publishers, 500+ brands, $270M+ commissions paid, $3.2B+ sales | One totals endpoint: publishers, brands, commissions paid, sales generated. *Optional: can stay manual and be updated each quarter.* |
-| API-05 | Bonus Campaign: campaign offers | `bonus-campaign.jsx` (`BC_OFFERS`) | 5 fixed brands; rates in the copy JSON | Running bonus offers: brand, logo, bonus rate, description, link, start and end dates |
-| API-06 | Fast Validation Offers: filterable brand list | `fast-validation-offers.jsx` (`FvoBrands`) | 97 brands copied by hand into the copy JSON | Live list: name, country, industry, validation days, logo, dashboard link |
 
 ## Blog content (WordPress)
 
 | ID | Page and section | File | Shows now | Data needed |
 |---|---|---|---|---|
-| API-07 | Homepage: "From the Involve blog" | `ia-bundle.jsx` (`BLOG_PUB`, `BLOG_ADV`) | 3 fixed posts per audience, all linking to /blog | 3 newest posts per audience (Publisher / Advertiser): title, featured image, URL |
-| API-08 | Blog page: the four category rows | `blog.jsx` (`BLOG_CATS`) | Posts copied by hand from the live blog | Newest posts per WordPress category: title, featured image, URL, publish date (~8 per row) |
+| API-07 | Homepage: "From the Involve blog" | `ia-bundle.jsx` (`BLOG_PUB`, `BLOG_ADV`) | 3 fixed posts per audience, all linking to involve.asia/blog/ | 3 newest posts per audience (Publisher / Advertiser): title, featured image, URL |
 
 ## Forms
 
@@ -32,6 +28,11 @@ Every language (EN, TH, ID, VN) uses the same JSX files, so one API serves all f
 |---|---|---|---|---|
 | API-09 | Get Started: advertiser lead form | `get-started.jsx` | Nothing (submit is blocked) | Endpoint that receives the form and sends it to Sales/CRM, with success and error responses |
 | API-10 | Earnings Estimate: website URL form | `earnings-estimate.jsx` | Nothing (submit is blocked) | Endpoint that returns an estimate, or the next step (e.g. sign-up with the URL prefilled). Needs a product decision first. |
+
+## Not needed for now
+
+- **Platform totals** (1,000,000+ publishers, 500+ brands, $270M+ commissions paid, $3.2B+ sales) stay as fixed numbers and are updated by hand. They don't need an API.
+- **Bonus Campaign, Fast Validation Offers and the Blog page** are hidden for now. Nothing links to them, they are noindex, and they're kept out of the sitemap (see `is_draft` in `build-seo.py`). Their data needs (live campaign offers, the fast-validation list, blog category feeds) come back if those pages do. The site's Blog links point to the live blog at involve.asia/blog/ until then.
 
 ## Deliberately not marked
 

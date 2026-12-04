@@ -2346,14 +2346,14 @@ function SuccessSlider({ c }) {
    Needs: the 3 newest WordPress posts per audience (Publisher / Advertiser): title, featured image, URL.
    Full list: API-NEEDED.md */
 const BLOG_PUB = [
-  { img: 'home-blog-pub-1.jpg', href: 'blog' },
-  { img: 'home-blog-pub-2.jpg', href: 'blog' },
-  { img: 'home-blog-pub-3.jpg', href: 'blog' },
+  { img: 'home-blog-pub-1.jpg', href: 'https://involve.asia/blog/' },
+  { img: 'home-blog-pub-2.jpg', href: 'https://involve.asia/blog/' },
+  { img: 'home-blog-pub-3.jpg', href: 'https://involve.asia/blog/' },
 ];
 const BLOG_ADV = [
-  { img: 'home-blog-adv-1.jpg', href: 'blog' },
-  { img: 'home-blog-adv-2.jpg', href: 'blog' },
-  { img: 'home-blog-adv-3.jpg', href: 'blog' },
+  { img: 'home-blog-adv-1.jpg', href: 'https://involve.asia/blog/' },
+  { img: 'home-blog-adv-2.jpg', href: 'https://involve.asia/blog/' },
+  { img: 'home-blog-adv-3.jpg', href: 'https://involve.asia/blog/' },
 ];
 function BlogSection({ c }) {
   const [btab, setBtab] = React.useState(0); // 0 = Publisher, 1 = Advertiser
@@ -2368,7 +2368,7 @@ function BlogSection({ c }) {
             <p className="bg-sub">{c.sub}</p>
           </div>
           <div className="bg-controls">
-            <a href="blog" className="bg-readall">{c.readAll} <Arrow /></a>
+            <a href="https://involve.asia/blog/" className="bg-readall">{c.readAll} <Arrow /></a>
             <div className="bg-tabs" role="tablist" aria-label={c.tabsLabel}>
               <button type="button" role="tab" aria-selected={btab === 0} className={'bg-tab' + (btab === 0 ? ' on' : '')} onClick={() => setBtab(0)}>{c.tabPub}</button>
               <button type="button" role="tab" aria-selected={btab === 1} className={'bg-tab' + (btab === 1 ? ' on' : '')} onClick={() => setBtab(1)}>{c.tabAdv}</button>
@@ -2385,7 +2385,7 @@ function BlogSection({ c }) {
             </a>
           ))}
         </div>
-        <a href="blog" className="bg-readall-m">{c.readAll} <Arrow /></a>
+        <a href="https://involve.asia/blog/" className="bg-readall-m">{c.readAll} <Arrow /></a>
       </div>
       <style>{`
         .bg-sec{ background:var(--warm-50); }
@@ -2444,12 +2444,6 @@ function BlogSection({ c }) {
    Centered caption + a 4-up row of headline stats that count up when scrolled into view. */
 // counter target + decimals per stat; the labels are en.json stats.labels and the number
 // patterns ("{n}+", "${n}M+" …) are stats.formats (same order), formatted with stats.numberLocale
-/* API-NEEDED [API-04] Platform totals (homepage stat band)
-   Now:   fixed numbers: 1,000,000+ publishers, $270M+ commissions paid, $3.2B+ sales, 500+ brands.
-   Needs: one platform-totals endpoint (publishers, brands, commissions paid, sales generated), rounded
-          down for display. Same figures are used on For Advertisers, About and Get Started.
-          Optional: these can also stay manual and be updated each quarter.
-   Full list: API-NEEDED.md */
 const STAT_BAND = [
   { to: 1000000, d: 0 },
   { to: 270, d: 0 }, // confirmed: $270M+
@@ -3733,7 +3727,7 @@ function NetworkMorphCTA({ emphasis = 'equal', hex = 3 }) {
 const FOOT = [
   { h: 'For Publishers', links: [['Overview','for-publishers'],['All Brands Directory','https://app.involve.asia/directory'],['Express Withdrawal','express-withdrawal'],['Developer API','api-overview'],['Data Feed','datafeed']] },
   { h: 'For Advertisers', links: [['Overview','for-advertisers'],['How We Track','how-we-track'],['Partner Discovery','partner-discovery'],['Automation','automation'],['Case Studies','https://involve.asia/blog/category/advertisers/success-stories/']] },
-  { h: 'Involve', links: [['About Us','about'],['Careers','https://careers.involve.asia/'],['Blog','blog'],['Support','https://helpcentre.involve.asia/'],['Terms & Conditions','terms-conditions'],['Privacy Policy','privacy-policy']] },
+  { h: 'Involve', links: [['About Us','about'],['Careers','https://careers.involve.asia/'],['Blog','https://involve.asia/blog/'],['Support','https://helpcentre.involve.asia/'],['Terms & Conditions','terms-conditions'],['Privacy Policy','privacy-policy']] },
 ];
 // [name, url, icon] — icons are the white 48×48 "[name]-Social Icon.svg" exports
 const SOCIAL = [['Facebook','https://www.facebook.com/involveasia','facebook'],['Twitter','https://twitter.com/InvolveAsia','twitter'],['Instagram','https://www.instagram.com/involveasia/','instagram'],['LinkedIn','https://www.linkedin.com/company/involve-asia/','linkedin']];

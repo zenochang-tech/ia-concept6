@@ -67,11 +67,6 @@ function BcHero({ c, login }) {
 
 /* ---------- Section 3 — Campaign offers (homepage .offer-card) ---------- */
 // brand/logo/slug here; the rate and description text (num, up, rem, desc) come from c.offers.items by index
-/* API-NEEDED [API-05] Bonus Campaign: campaign offers
-   Now:   5 fixed brands here; their bonus rate and description are in content/pages/bonus-campaign/<lang>.json (offers.items).
-   Needs: the currently running bonus-campaign offers: brand, logo, bonus rate, short description, offer slug/link,
-          start/end dates, so ended campaigns drop off on their own.
-   Full list: API-NEEDED.md */
 const BC_OFFERS = [
   { brand: 'GOM Lab', logo: 'gomlab.svg', slug: 'gom-lab-affiliate-program' },
   { brand: 'Airwallex', logo: 'airwallex.webp', slug: 'airwallex-affiliate-program' },
