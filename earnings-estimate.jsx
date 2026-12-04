@@ -29,6 +29,11 @@ function EeHexField() {
   );
 }
 
+/* API-NEEDED [API-10] Earnings Estimate: website URL form
+   Now:   the form's onSubmit only prevents default; nothing is estimated.
+   Needs: an endpoint that takes a website or social profile URL and returns an earnings estimate,
+          or the next step (e.g. sign-up with the URL prefilled). Needs a product decision first.
+   Full list: API-NEEDED.md */
 function EarningsHero({ c }) {
   return (
     <section className="ee-sec">

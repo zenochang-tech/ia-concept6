@@ -122,6 +122,11 @@ function FvoWhy({ c }) {
 }
 
 /* ---------- Section 3 — Fast-validation brands (filterable list) ---------- */
+/* API-NEEDED [API-06] Fast Validation Offers: filterable brand list
+   Now:   97 brands copied by hand into content/pages/fast-validation-offers/<lang>.json (brands.items).
+   Needs: the live fast-validation offer list: name, country, industry, validation days, logo, dashboard link.
+          Country and industry filter values should match brands.countries / brands.industries.
+   Full list: API-NEEDED.md */
 function FvoBrands({ c }) {
   const [country, setCountry] = React.useState('all');
   const [industry, setIndustry] = React.useState('all');

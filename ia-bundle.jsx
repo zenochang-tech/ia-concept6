@@ -879,6 +879,11 @@ function HeroHeadline({ dark }) {
    dual Publisher/Advertiser value-prop flanking a cutout figure, with floating
    payout cards + a total-sales card. Static layout (Phase 1); the spiral/float
    entrance motion is layered in a later phase. */
+/* API-NEEDED [API-01] Homepage hero: "Payout Completed" card
+   Now:   mock list HERO_PAYOUTS below; Hero() shows a random one every 3–6 s.
+   Needs: recent real publisher payouts (brand name, amount, currency), newest first, ~10 items.
+          Anonymised: never send publisher names or IDs to the page.
+   Full list: API-NEEDED.md */
 const HERO_PAYOUTS = [
   { brand: 'GrabTransport (MY)', amt: '48.00', dot: '#14cf55' },
   { brand: 'Shopee', amt: '16.00', dot: '#f05826' },
@@ -895,6 +900,11 @@ const HERO_PAYOUTS = [
 // number, never the hero or the payout stack.
 // Formats a number for the page's language (en.json/id.json "numberLocale"); d = fixed decimals.
 const fmtNum = (n, loc, d = 0) => Number(n).toLocaleString(loc || 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+/* API-NEEDED [API-02] Homepage hero: "Sales Driven, last 30 days" counter
+   Now:   starts at a fixed 15,612,881 and adds a random amount every 4–6 s.
+   Needs: total sales driven in the last 30 days (USD), plus a recent rate (e.g. sales per minute)
+          so the counter can keep ticking between refreshes.
+   Full list: API-NEEDED.md */
 function HeroSales({ c }) {
   const START = 15612881;
   const [sales, setSales] = React.useState(START);
@@ -1434,6 +1444,11 @@ function KeepsMoving() {
    cards (scrim + brand mark + commission chip + publisher count). Static (Phase 1). */
 // category labels (en.json live.cats) — the index picks the seeded subset below
 // comm rates are PLACEHOLDERS — wire to the live directory data at dev time (varied, not a flat rate).
+/* API-NEEDED [API-03] Homepage "Live Brand Directory" (See what's live right now)
+   Now:   6 mock brands with made-up commission rates and publisher counts; the category filter shuffles them.
+   Needs: live offers per category (category list matches live.cats in en.json): brand name, logo, photo,
+          max commission %, number of publishers promoting, "New" flag, offer link. ~6 per category.
+   Full list: API-NEEDED.md */
 const LIVE_BRANDS = [
   { name: 'Shopee', comm: '4.0', pub: '6,302' },
   { name: 'Uniqlo', comm: '5.0', pub: '2,214', boxed: true },
@@ -2326,6 +2341,10 @@ function SuccessSlider({ c }) {
    (per audience, most recent first). Each card = background image + title + "Read more".
    Mobile mirrors the "Real results" section: tabs above the scroller, "Read the blog" CTA below it. */
 // Card image + link per post; the titles (en.json blog.pubPosts / advPosts) are zipped in by index.
+/* API-NEEDED [API-07] Homepage "From the Involve blog" cards
+   Now:   3 fixed posts per audience; titles in content/pages/index/<lang>.json (blog.pubPosts / advPosts), all links go to /blog.
+   Needs: the 3 newest WordPress posts per audience (Publisher / Advertiser): title, featured image, URL.
+   Full list: API-NEEDED.md */
 const BLOG_PUB = [
   { img: 'home-blog-pub-1.jpg', href: 'blog' },
   { img: 'home-blog-pub-2.jpg', href: 'blog' },
@@ -2425,6 +2444,12 @@ function BlogSection({ c }) {
    Centered caption + a 4-up row of headline stats that count up when scrolled into view. */
 // counter target + decimals per stat; the labels are en.json stats.labels and the number
 // patterns ("{n}+", "${n}M+" …) are stats.formats (same order), formatted with stats.numberLocale
+/* API-NEEDED [API-04] Platform totals (homepage stat band)
+   Now:   fixed numbers: 1,000,000+ publishers, $270M+ commissions paid, $3.2B+ sales, 500+ brands.
+   Needs: one platform-totals endpoint (publishers, brands, commissions paid, sales generated), rounded
+          down for display. Same figures are used on For Advertisers, About and Get Started.
+          Optional: these can also stay manual and be updated each quarter.
+   Full list: API-NEEDED.md */
 const STAT_BAND = [
   { to: 1000000, d: 0 },
   { to: 270, d: 0 }, // confirmed: $270M+

@@ -28,6 +28,12 @@ function PricingHexField() {
 /* Get Started hero — advertiser lead form (copy + fields from app.involve.asia/v2/affiliate-advertiser).
    Static: onSubmit is preventDefault (no backend wired yet).
    The option VALUES below stay English (form data); their labels come from the copy by index. */
+/* API-NEEDED [API-04 + API-09] Get Started: hero stats and advertiser lead form
+   Now:   stats are fixed strings in content/pages/get-started/<lang>.json (hero.stats); the form's onSubmit only prevents default.
+   Needs: API-04: same platform-totals endpoint. API-09: an endpoint that receives the lead form
+          (website, AOV, name, phone, business email, country, industry, budget) and sends it to Sales/CRM,
+          with success and error responses for the page to show.
+   Full list: API-NEEDED.md */
 const GS_COUNTRIES = ['Malaysia', 'Singapore', 'Indonesia', 'Thailand', 'Philippines', 'Vietnam', 'Taiwan', 'Hong Kong', 'Other'];
 const GS_INDUSTRIES = ['E-commerce & Retail', 'Fashion & Apparel', 'Beauty & Personal Care', 'Electronics', 'Travel & Hospitality', 'Financial Services', 'Food & Beverage', 'Health & Wellness', 'Gaming', 'Other'];
 const GS_BUDGETS = ['Under $1,000', '$1,000 – $5,000', '$5,000 – $20,000', '$20,000 – $50,000', '$50,000+'];

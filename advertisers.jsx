@@ -594,6 +594,10 @@ function CountStat({ prefix = '', value, decimals = 0, suffix = '', comma = fals
   }, []);
   return <b ref={ref}>{txt}</b>;
 }
+/* API-NEEDED [API-04] Platform totals (For Advertisers stat honeycomb)
+   Now:   fixed 500 brands, 1,000,000 publishers, $3.2B sales in the JSX below.
+   Needs: same platform-totals endpoint as the homepage stat band.
+   Full list: API-NEEDED.md */
 function AdvStats({ c, locale }) {
   return (
     <section id="adv-stats" className="as-sec">

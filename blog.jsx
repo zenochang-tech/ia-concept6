@@ -145,6 +145,11 @@ function BlogCatBar({ cats, c }) {
 /* ---------- Sections 2–5 — the live page's four categories, same order and "See All" targets ---------- */
 // slug + featured image per post; the category label/tag/title and the post titles come from
 // c.cats (same order), zipped by index in BlogApp
+/* API-NEEDED [API-08] Blog page: the four category rows
+   Now:   posts copied by hand from the live blog; titles in content/pages/blog/<lang>.json (cats).
+   Needs: the newest posts per WordPress category (Affiliate Programs, Getting Started, Publisher Stories,
+          Advertiser Stories): title, featured image, URL, publish date, ~8 per row.
+   Full list: API-NEEDED.md */
 const BLOG_CATS = [
   { id: 'programs', tone: 'pub',
     all: BLOG_BASE + 'category/partners/featured-offers/', posts: [
