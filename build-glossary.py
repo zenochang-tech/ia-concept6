@@ -244,6 +244,8 @@ PAGE = """<!DOCTYPE html>
 <meta property="og:title" content="{metaTitle}" />
 <meta property="og:description" content="{metaDescription}" />
 <meta property="og:url" content="{canonical}" />
+<link rel="icon" type="image/png" sizes="32x32" href="media/brand/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="media/brand/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="{fonts}" rel="stylesheet" />
