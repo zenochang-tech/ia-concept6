@@ -35,7 +35,6 @@ function PubHero({ c }) {
       {/* honeycomb backdrop (same field as the final CTA) — spans the hero + plan cards */}
       <div className="prh-honey" aria-hidden="true"><PricingHexField /></div>
       <div className="wrap prh-wrap">
-        <span className="prh-eyebrow" data-reveal>{c.eyebrow}</span>
         <h1 className="prh-title" data-reveal data-reveal-delay="1">{c.title}</h1>
         <p className="prh-sub" data-reveal data-reveal-delay="2">{rich(c.sub)}</p>
       </div>
@@ -47,9 +46,7 @@ function PubHero({ c }) {
           -webkit-mask-image:linear-gradient(180deg, transparent 0%, #000 12%, #000 80%, transparent 100%); mask-image:linear-gradient(180deg, transparent 0%, #000 12%, #000 80%, transparent 100%); }
         .prh-hexfield .hx{ will-change:transform; }
         .prh-wrap{ position:relative; z-index:1; text-align:center; }
-        .prh-eyebrow{ display:inline-block; font:600 13px/1 var(--font-body); letter-spacing:.02em; color:var(--midnight-light);
-          background:var(--midnight-light-tint); border-radius:var(--r-full); padding:8px 15px; }
-        .prh-title{ margin-top:30px; font-size:clamp(28px,4.2vw,50px); line-height:1.08; letter-spacing:-.03em; color:var(--warm-900); }
+        .prh-title{ margin-top:0; font-size:clamp(28px,4.2vw,50px); line-height:1.08; letter-spacing:-.03em; color:var(--warm-900); }
         .prh-sub{ margin:26px auto 0; max-width:730px; font-size:16px; line-height:1.35; color:var(--warm-600); }
       `}</style>
     </section>
@@ -138,7 +135,6 @@ function PricingCompare({ c }) {
     <section id="pricing-compare" className="cmp-sec">
       <div className="wrap">
         <div className="cmp-head" data-reveal>
-          <span className="cmp-eyebrow">{c.eyebrow}</span>
           <h2 className="cmp-title">{c.title}</h2>
           <p className="cmp-sub">{c.sub}</p>
         </div>
@@ -177,8 +173,7 @@ function PricingCompare({ c }) {
       <style>{`
         .cmp-sec{ background:var(--warm-50); padding:clamp(56px,9vh,110px) 0; }
         .cmp-head{ text-align:center; max-width:720px; margin:0 auto clamp(30px,4.6vh,52px); }
-        .cmp-eyebrow{ display:inline-block; font:700 12px/1 var(--font-body); letter-spacing:.08em; text-transform:uppercase; color:var(--midnight-light); background:var(--midnight-light-tint); border-radius:var(--r-full); padding:7px 14px; }
-        .cmp-title{ margin-top:16px; font-size:clamp(24px,3vw,34px); line-height:1.1; letter-spacing:-.02em; color:var(--warm-900); }
+        .cmp-title{ margin-top:0; font-size:clamp(24px,3vw,34px); line-height:1.1; letter-spacing:-.02em; color:var(--warm-900); }
         .cmp-sub{ margin-top:12px; font-size:16px; line-height:1.4; color:var(--warm-600); }
         .cmp-scroll{ overflow-x:auto; scrollbar-width:thin; }
         .cmp-table{ display:flex; flex-direction:column; min-width:0; max-width:1080px; margin:0 auto;

@@ -4,7 +4,6 @@
     "description": "Affiliate marketing plans from USD 49 a month. Compare Starter, Brand Affiliate Club and Enterprise, and pay publishers only for verified sales."
   },
   "hero": {
-    "eyebrow": "Plans and pricing",
     "title": "The plan that fits your growth.",
     "sub": "Whether you are launching your first program, turning your customers into affiliates, or running at scale, pick the plan that matches your stage."
   },
@@ -67,7 +66,6 @@
     ]
   },
   "compare": {
-    "eyebrow": "Pricing Plans",
     "title": "Compare our partnership levels",
     "sub": "Simple, transparent pricing engineered to scale your affiliate channel.",
     "included": "Included",
@@ -75,28 +73,127 @@
     "labelHead": "Platform features",
     "recommended": "Recommended",
     "plans": [
-      { "name": "Starter", "price": "USD 49", "unit": "a month", "cta": "Get started" },
-      { "name": "Brand Affiliate Club", "price": "USD 99", "unit": "a month", "cta": "Get started" },
-      { "name": "Enterprise", "price": "Custom", "cta": "Talk to sales" }
+      {
+        "name": "Starter",
+        "price": "USD 49",
+        "unit": "a month",
+        "cta": "Get started"
+      },
+      {
+        "name": "Brand Affiliate Club",
+        "price": "USD 99",
+        "unit": "a month",
+        "cta": "Get started"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "cta": "Talk to sales"
+      }
     ],
     "rows": [
-      ["Monthly price", "USD 49", "USD 99", "Custom"],
-      ["Minimum term", "3 months", "3 months", "Minimum monthly spend of USD 5,000"],
-      ["Best for", "New to affiliate marketing and launching a first program", "Turning your customers into affiliates", "Large brands, high volumes, custom requirements"],
-      ["Publisher selection", "Publishers apply to join", "Publishers apply to join", "Publishers apply, plus curated by our in-house team"],
-      ["Tracking integration", true, true, true],
-      ["Program setup", true, true, true],
-      ["Access to the Involve Asia publisher platform", true, true, true],
-      ["Performance dashboard and reports", true, true, true],
-      ["Self-serve campaign management", true, true, true],
-      ["Customer recruitment through your own touchpoints", false, true, false],
-      ["Customer activation and ongoing support", false, true, false],
-      ["Helpdesk support", true, false, false],
-      ["Dedicated growth consultant", false, true, false],
-      ["Fully managed campaign strategy and optimisation", false, false, true],
-      ["Tailored reporting and regular performance reviews", false, false, true],
-      ["Dedicated account management", false, false, true],
-      ["Verified conversions and fraud protection", true, true, true]
+      [
+        "Monthly price",
+        "USD 49",
+        "USD 99",
+        "Custom"
+      ],
+      [
+        "Minimum term",
+        "3 months",
+        "3 months",
+        "Minimum monthly spend of USD 5,000"
+      ],
+      [
+        "Best for",
+        "New to affiliate marketing and launching a first program",
+        "Turning your customers into affiliates",
+        "Large brands, high volumes, custom requirements"
+      ],
+      [
+        "Publisher selection",
+        "Publishers apply to join",
+        "Publishers apply to join",
+        "Publishers apply, plus curated by our in-house team"
+      ],
+      [
+        "Tracking integration",
+        true,
+        true,
+        true
+      ],
+      [
+        "Program setup",
+        true,
+        true,
+        true
+      ],
+      [
+        "Access to the Involve Asia publisher platform",
+        true,
+        true,
+        true
+      ],
+      [
+        "Performance dashboard and reports",
+        true,
+        true,
+        true
+      ],
+      [
+        "Self-serve campaign management",
+        true,
+        true,
+        true
+      ],
+      [
+        "Customer recruitment through your own touchpoints",
+        false,
+        true,
+        false
+      ],
+      [
+        "Customer activation and ongoing support",
+        false,
+        true,
+        false
+      ],
+      [
+        "Helpdesk support",
+        true,
+        false,
+        false
+      ],
+      [
+        "Dedicated growth consultant",
+        false,
+        true,
+        false
+      ],
+      [
+        "Fully managed campaign strategy and optimisation",
+        false,
+        false,
+        true
+      ],
+      [
+        "Tailored reporting and regular performance reviews",
+        false,
+        false,
+        true
+      ],
+      [
+        "Dedicated account management",
+        false,
+        false,
+        true
+      ],
+      [
+        "Verified conversions and fraud protection",
+        true,
+        true,
+        true
+      ]
     ]
   },
   "essentials": {
