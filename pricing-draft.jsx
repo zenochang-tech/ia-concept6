@@ -154,7 +154,7 @@ function PricingPlans({ c }) {
               <h3 className="pp-name">{p.name}</h3>
               <p className="pp-desc">{p.desc}</p>
               <div className="pp-price"><span className="pp-amt">{p.price}</span>{p.unit && <span className="pp-unit">{p.unit}</span>}</div>
-              {p.priceNote && <p className="pp-pricenote">{p.priceNote}</p>}
+              {p.priceNote && <p className="pp-pricenote"><FeatLabel f={p.priceNote} /></p>}
               <span className="pp-divider" aria-hidden="true" />
               {p.plus && <p className="pp-plus">{p.plus}</p>}
               <ul className="pp-feats">
@@ -206,7 +206,7 @@ function PricingPlans({ c }) {
 function PricingCompare({ c }) {
   const cell = (v) => v === true
     ? <span className="cmp-chk" aria-label={c.included}><PlanCheck /></span>
-    : v === false ? <span className="cmp-dash" aria-label={c.notIncluded}>×</span> : v;
+    : v === false ? <span className="cmp-dash" aria-label={c.notIncluded}>×</span> : <span><FeatLabel f={v} /></span>;
   const [st, gr, en] = c.plans;
   return (
     <section id="pricing-compare" className="cmp-sec">

@@ -5,7 +5,7 @@
   },
   "hero": {
     "title": "The plan that fits your growth.",
-    "sub": "Whether you are launching your first program, turning your customers into affiliates, or running at scale, pick the plan that matches your stage."
+    "sub": "Whether you are launching your first program, growing it through your own customers, or running at scale, pick the plan that matches your stage."
   },
   "plans": {
     "recommended": "Recommended",
@@ -21,7 +21,7 @@
         "feats": [
           "Tracking integration",
           "Program setup",
-          "Access to the Involve Asia publisher platform",
+          "Access to our network of publishers",
           "Performance dashboard and reports",
           "Self-serve campaign management",
           "Helpdesk support"
@@ -29,7 +29,7 @@
       },
       {
         "name": "Buyers2Affiliate",
-        "desc": "For brands new to affiliate marketing that want to launch a program that grows through their own customers.",
+        "desc": "For brands looking to grow their affiliate program through their own customers.",
         "price": "USD 99",
         "unit": "a month",
         "priceNote": "3-month minimum term",
@@ -37,15 +37,15 @@
         "feats": [
           "Tracking integration",
           "Program setup",
-          "Access to the Involve Asia publisher platform",
+          "Access to our network of publishers",
           "Performance dashboard and reports",
           "Self-serve campaign management",
           [
-            "Buyers2Affiliate Recruitment",
+            "Buyers2Affiliate Recruitment, managed by our team",
             "Invites through your own touchpoints, with one-click sign-up"
           ],
           [
-            "Buyers2Affiliate Activation",
+            "Buyers2Affiliate Activation, managed by our team",
             "Onboarding guide, a club group for your brand, and reminders"
           ],
           "Dedicated growth consultant"
@@ -55,12 +55,15 @@
         "name": "Enterprise",
         "desc": "For brands that need a fully managed program, with complex needs, high transaction volumes or custom requirements.",
         "price": "Custom",
-        "priceNote": "Minimum monthly spend of USD 5,000",
+        "priceNote": [
+          "Minimum monthly spend of USD 5,000",
+          "Your total commission spend, including what publishers earn and Involve Asia's share"
+        ],
         "cta": "Talk to sales",
         "feats": [
           "Tracking integration",
           "Program setup",
-          "Access to the Involve Asia publisher platform",
+          "Access to our network of publishers",
           "Performance dashboard and reports",
           "Any interested publisher can apply, plus publishers hand-picked by our in-house team",
           "Fully managed campaign strategy and optimisation",
@@ -107,12 +110,15 @@
         "Minimum term",
         "3 months",
         "3 months",
-        "Minimum monthly spend of USD 5,000"
+        [
+          "Minimum monthly spend of USD 5,000",
+          "Your total commission spend, including what publishers earn and Involve Asia's share"
+        ]
       ],
       [
         "Best for",
         "New to affiliate marketing and launching a first program",
-        "New to affiliate marketing and growing through your own customers",
+        "Growing your program through your own customers",
         "A fully managed program for complex needs, high volumes or custom requirements"
       ],
       [
@@ -134,7 +140,7 @@
         true
       ],
       [
-        "Access to the Involve Asia publisher platform",
+        "Access to our network of publishers",
         true,
         true,
         true
@@ -146,10 +152,10 @@
         true
       ],
       [
-        "Self-serve campaign management",
-        true,
-        true,
-        false
+        "Campaign management",
+        "Self-serve",
+        "Self-serve for publisher campaigns; your Buyers2Affiliate campaign is managed by us",
+        "Fully managed"
       ],
       [
         [
@@ -174,12 +180,6 @@
         "Helpdesk",
         "Dedicated growth consultant",
         "Dedicated account manager"
-      ],
-      [
-        "Fully managed campaign strategy and optimisation",
-        false,
-        false,
-        true
       ],
       [
         "Tailored reporting and regular performance reviews",
@@ -263,7 +263,7 @@
       ],
       [
         "Which plan should I pick?",
-        "Start with Starter to launch your first program. Choose Buyers2Affiliate to turn your customers into affiliates, with a dedicated growth consultant. Talk to us for Enterprise."
+        "Start with Starter to launch your first program. Choose Buyers2Affiliate to grow your program through your own customers, with a dedicated growth consultant. Talk to us for Enterprise."
       ],
       [
         "How are results tracked?",
