@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "title": "Pricing (draft) | Involve Asia",
+    "description": "Affiliate marketing plans from USD 49 a month. Compare Starter, Brand Affiliate Club and Enterprise, and pay publishers only for verified sales."
+  },
+  "hero": {
+    "eyebrow": "Plans and pricing",
+    "title": "The plan that fits your growth.",
+    "sub": "Whether you are launching your first program, turning your customers into affiliates, or running at scale, pick the plan that matches your stage."
+  },
+  "plans": {
+    "recommended": "Recommended",
+    "terms": "Starter and Brand Affiliate Club have a 3-month minimum term. Enterprise has a minimum monthly spend of USD 5,000.",
+    "items": [
+      {
+        "name": "Starter",
+        "desc": "For brands new to affiliate marketing that want to launch their first affiliate program.",
+        "price": "USD 49",
+        "unit": "a month",
+        "priceNote": "3-month minimum term",
+        "cta": "Get started",
+        "feats": [
+          "Tracking integration",
+          "Program setup",
+          "Access to the Involve Asia publisher platform",
+          "Performance dashboard and reports",
+          "Self-serve campaign management",
+          "Helpdesk support"
+        ]
+      },
+      {
+        "name": "Brand Affiliate Club",
+        "desc": "For brands that want to turn their own customers into their first affiliates.",
+        "price": "USD 99",
+        "unit": "a month",
+        "priceNote": "3-month minimum term",
+        "cta": "Get started",
+        "feats": [
+          "Tracking integration",
+          "Program setup",
+          "Access to the Involve Asia publisher platform",
+          "Performance dashboard and reports",
+          "Self-serve campaign management",
+          "Customer recruitment: invites through your own touchpoints, with one-click sign-up",
+          "Customer activation: onboarding guide, a club group for your brand, and reminders",
+          "Dedicated growth consultant"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "desc": "For large brands with high transaction volumes or custom requirements, with a fully managed, customised program.",
+        "price": "Custom",
+        "priceNote": "Minimum monthly spend of USD 5,000",
+        "cta": "Talk to sales",
+        "feats": [
+          "Tracking integration",
+          "Program setup",
+          "Access to the Involve Asia publisher platform",
+          "Performance dashboard and reports",
+          "Self-serve campaign management",
+          "Publishers apply to join, plus publishers curated by our in-house team",
+          "Fully managed campaign strategy and optimisation",
+          "Tailored reporting and regular performance reviews",
+          "Dedicated account management"
+        ]
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "Pricing Plans",
+    "title": "Compare our partnership levels",
+    "sub": "Simple, transparent pricing engineered to scale your affiliate channel.",
+    "included": "Included",
+    "notIncluded": "Not included",
+    "labelHead": "Platform features",
+    "recommended": "Recommended",
+    "plans": [
+      { "name": "Starter", "price": "USD 49", "unit": "a month", "cta": "Get started" },
+      { "name": "Brand Affiliate Club", "price": "USD 99", "unit": "a month", "cta": "Get started" },
+      { "name": "Enterprise", "price": "Custom", "cta": "Talk to sales" }
+    ],
+    "rows": [
+      ["Monthly price", "USD 49", "USD 99", "Custom"],
+      ["Minimum term", "3 months", "3 months", "Minimum monthly spend of USD 5,000"],
+      ["Best for", "New to affiliate marketing and launching a first program", "Turning your customers into affiliates", "Large brands, high volumes, custom requirements"],
+      ["Publisher selection", "Publishers apply to join", "Publishers apply to join", "Publishers apply, plus curated by our in-house team"],
+      ["Tracking integration", true, true, true],
+      ["Program setup", true, true, true],
+      ["Access to the Involve Asia publisher platform", true, true, true],
+      ["Performance dashboard and reports", true, true, true],
+      ["Self-serve campaign management", true, true, true],
+      ["Customer recruitment through your own touchpoints", false, true, false],
+      ["Customer activation and ongoing support", false, true, false],
+      ["Helpdesk support", true, false, false],
+      ["Dedicated growth consultant", false, true, false],
+      ["Fully managed campaign strategy and optimisation", false, false, true],
+      ["Tailored reporting and regular performance reviews", false, false, true],
+      ["Dedicated account management", false, false, true],
+      ["Verified conversions and fraud protection", true, true, true]
+    ]
+  },
+  "essentials": {
+    "title": "Every plan comes with the essentials.",
+    "items": [
+      {
+        "title": "Publishers in every category",
+        "desc": "Access to publishers across retail, travel, beauty, finance, and more."
+      },
+      {
+        "title": "Precision tracking",
+        "desc": "Every click and conversion tracked in one dashboard."
+      },
+      {
+        "title": "Conversion verification",
+        "desc": "Every conversion verified before you pay."
+      },
+      {
+        "title": "Human support from day one",
+        "desc": "A helpdesk, a growth consultant or a dedicated account manager, depending on your plan."
+      }
+    ]
+  },
+  "how": {
+    "title": "How pricing works, in two clear parts.",
+    "plan": {
+      "title": "Your platform plan.",
+      "d": "A monthly fee (USD 49 for Starter, USD 99 for Brand Affiliate Club, or custom for Enterprise) and a 3-month minimum term. This is what you pay Involve Asia to run your program.",
+      "notes": [
+        "The 3-month minimum gives a new program enough time to recruit publishers and gather data before you decide what is next."
+      ]
+    },
+    "pay": {
+      "title": "What you pay publishers.",
+      "d": "A commission you set on each offer, paid only when a publisher drives a real, verified sale. This is the pay-for-results part, so this spend always maps to revenue.",
+      "callout": "Affiliate marketing is pure performance. You set the commission rates, and you only pay publishers after validation."
+    }
+  },
+  "logos": {
+    "caption": "Trusted by brands your customers already know, across retail, travel, beauty, and finance."
+  },
+  "faq": {
+    "title": "Pricing questions, answered.",
+    "items": [
+      [
+        "What do I actually pay publishers?",
+        "You set the commission for each offer. Publishers earn it only when they drive a real sale, so your spend maps to revenue."
+      ],
+      [
+        "What is Brand Affiliate Club?",
+        "A plan that turns your customers into your first affiliates. Our team sets up your program, invites customers through your own touchpoints, such as your thank-you page, packaging and social channels, and helps them start sharing."
+      ],
+      [
+        "Why a 3-month minimum?",
+        "Affiliate programs need time to recruit publishers and gather data. Three months is enough to see real results."
+      ],
+      [
+        "What happens after the 3-month minimum?",
+        "Your plan continues month to month, and you can upgrade, downgrade, or cancel it as your program evolves."
+      ],
+      [
+        "How does Enterprise pricing work?",
+        "Enterprise is priced around your volume and requirements, with a minimum monthly spend of USD 5,000. Talk to us and we will build a plan around your goals."
+      ],
+      [
+        "Can I change plans later?",
+        "Yes. Move from Starter to Brand Affiliate Club, or up to Enterprise, as your program scales."
+      ],
+      [
+        "Which plan should I pick?",
+        "Start with Starter to launch your first program. Choose Brand Affiliate Club to turn your customers into affiliates, with a dedicated growth consultant. Talk to us for Enterprise."
+      ],
+      [
+        "How are results tracked?",
+        "Every click and conversion is tracked to the publisher who drove it, and verified before payout."
+      ]
+    ]
+  },
+  "cta": {
+    "title": "Not sure where to start? We'll help.",
+    "sub": "Book a quick call and our team will map out the fastest way to grow your brand with Involve Asia.",
+    "label": "Talk to sales"
+  }
+}
