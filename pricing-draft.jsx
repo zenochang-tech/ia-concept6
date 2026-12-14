@@ -1,6 +1,6 @@
 /* ============================================================================
    pricing-draft.jsx — DRAFT of the Pricing page with the proposed new plans
-   (Starter / Brand Affiliate Club / Enterprise), from IA-pricing-page-copy-proposal.xlsx.
+   (Starter / Buyers2Affiliate / Enterprise), from IA-pricing-page-copy-proposal.xlsx.
    Copy of pricing.jsx; hidden (noindex, not in the sitemap, not linked). Copy lives in
    content/pages/pricing-draft/en.json (English only for now).
    Loaded AFTER ia-shared.jsx (which defines Nav/Footer/etc. and exposes them on
@@ -60,7 +60,7 @@ function PubHero({ c }) {
 // won't pre-fill the form until VALID_PLANS there is updated.
 const PRICING_PLANS = [
   { key: 'starter', plan: 'Starter', href: 'get-started' },
-  { key: 'club', plan: 'Brand Affiliate Club', href: 'get-started', recommended: true },
+  { key: 'club', plan: 'Buyers2Affiliate', href: 'get-started', recommended: true },
   { key: 'enterprise', plan: 'Enterprise', href: 'get-started' },
 ];
 /* Info tooltip (design system: .tip + .tip-bubble, Midnight bubble, max 240px, hover/focus).
@@ -134,9 +134,10 @@ const TIP_CSS = `
     width:max-content; max-width:240px; padding:8px 12px; background:var(--midnight); color:#fff; border:1px solid var(--warm-200);
     border-radius:var(--r-md); font:500 13px/1.45 var(--font-body); text-align:left; letter-spacing:0; text-transform:none;
     box-shadow:0 4px 12px rgba(15,28,46,.08),0 2px 4px rgba(15,28,46,.04); z-index:1200;
-    opacity:0; visibility:hidden; pointer-events:none; transition:opacity 150ms cubic-bezier(.4,0,.2,1), visibility 150ms; }
-  .tip.open .tip-bubble{ opacity:1; visibility:visible; }
-  @media (prefers-reduced-motion:reduce){ .tip-bubble, .tip-btn{ transition:none; } }
+    display:none; pointer-events:none; }
+  /* closed bubbles take no space, so they can't widen the page on phones */
+  .tip.open .tip-bubble{ display:block; }
+  @media (prefers-reduced-motion:reduce){ .tip-btn{ transition:none; } }
 `;
 function PlanCheck() {
   return (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg>);
