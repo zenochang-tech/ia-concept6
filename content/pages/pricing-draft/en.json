@@ -40,8 +40,14 @@
           "Access to the Involve Asia publisher platform",
           "Performance dashboard and reports",
           "Self-serve campaign management",
-          "Customer recruitment: invites through your own touchpoints, with one-click sign-up",
-          "Customer activation: onboarding guide, a club group for your brand, and reminders",
+          [
+            "Brand Affiliate Club Recruitment",
+            "Invites through your own touchpoints, with one-click sign-up"
+          ],
+          [
+            "Brand Affiliate Club Activation",
+            "Onboarding guide, a club group for your brand, and reminders"
+          ],
           "Dedicated growth consultant"
         ]
       },
@@ -147,13 +153,19 @@
         true
       ],
       [
-        "Customer recruitment through your own touchpoints",
+        [
+          "Brand Affiliate Club Recruitment",
+          "Invites through your own touchpoints, with one-click sign-up"
+        ],
         false,
         true,
         false
       ],
       [
-        "Customer activation and ongoing support",
+        [
+          "Brand Affiliate Club Activation",
+          "Onboarding guide, a club group for your brand, and reminders"
+        ],
         false,
         true,
         false

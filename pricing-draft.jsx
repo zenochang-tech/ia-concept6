@@ -63,6 +63,81 @@ const PRICING_PLANS = [
   { key: 'club', plan: 'Brand Affiliate Club', href: 'get-started', recommended: true },
   { key: 'enterprise', plan: 'Enterprise', href: 'get-started' },
 ];
+/* Info tooltip (design system: .tip + .tip-bubble, Midnight bubble, max 240px, hover/focus).
+   Also opens on tap for touch screens; Esc or tapping elsewhere closes it. The bubble is kept
+   inside the screen and inside the comparison table (which clips its overflow). */
+let TIP_SEQ = 0;
+function InfoTip({ label, text }) {
+  const [open, setOpen] = React.useState(false);
+  const [shift, setShift] = React.useState(0);
+  const id = React.useMemo(() => 'tip-' + (++TIP_SEQ), []);
+  const wrapRef = React.useRef(null);
+  const bubRef = React.useRef(null);
+  const press = React.useRef(null);  // {type, wasOpen} of the pointer press that leads to a click
+  React.useLayoutEffect(() => {
+    if (!open || !bubRef.current) { setShift(0); return; }
+    const b = bubRef.current.getBoundingClientRect();
+    const box = wrapRef.current.closest('.cmp-table');
+    const r = box ? box.getBoundingClientRect() : { left: 0, right: document.documentElement.clientWidth };
+    const pad = 8, left = b.left - shift, right = b.right - shift;
+    let d = 0;
+    if (left < r.left + pad) d = r.left + pad - left;
+    else if (right > r.right - pad) d = r.right - pad - right;
+    setShift(d);
+  }, [open]);
+  React.useEffect(() => {
+    if (!open) return;
+    const away = (e) => { if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('pointerdown', away);
+    document.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('pointerdown', away); document.removeEventListener('keydown', esc); };
+  }, [open]);
+  return (
+    <span className={'tip tip-top' + (open ? ' open' : '')} ref={wrapRef}
+      onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+      <button type="button" className="tip-btn" aria-label={`About ${label}`} aria-describedby={id} aria-expanded={open}
+        onPointerDown={(e) => { press.current = { type: e.pointerType, wasOpen: open }; }}
+        onClick={() => {
+          const p = press.current; press.current = null;
+          if (p && p.type === 'mouse') setOpen(true);        // mouse: hover already opened it, keep it open
+          else if (p) setOpen(!p.wasOpen);                   // touch/pen: tap opens, tap again closes
+          else setOpen((o) => !o);                           // keyboard (Enter/Space)
+        }}
+        onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" /><path d="M12 11v5.5" /><path d="M12 7.6v.01" strokeWidth="2.6" /></svg>
+      </button>
+      <span className="tip-bubble" role="tooltip" id={id} ref={bubRef} style={{ '--tip-shift': shift + 'px' }}>{text}</span>
+    </span>
+  );
+}
+// A feature is a string, or [label, tooltip] for a feature with an info tooltip.
+function FeatLabel({ f }) {
+  if (!Array.isArray(f)) return f;
+  // keep the last word and the icon together, so the icon never wraps onto a line of its own
+  const words = f[0].split(' ');
+  const last = words.pop();
+  return <span className="feat-l">{words.length ? words.join(' ') + ' ' : ''}<span className="feat-nw">{last}<InfoTip label={f[0]} text={f[1]} /></span></span>;
+}
+const TIP_CSS = `
+  .feat-l{ display:inline; }
+  .feat-nw{ white-space:nowrap; }
+  .feat-nw .tip-bubble{ white-space:normal; }
+  .tip{ position:relative; display:inline-flex; vertical-align:-3px; margin-left:6px; }
+  .tip-btn{ display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px; padding:0; border:0; background:none;
+    color:var(--warm-400); cursor:pointer; border-radius:50%; position:relative; transition:color 150ms cubic-bezier(.4,0,.2,1); }
+  .tip-btn::after{ content:""; position:absolute; inset:-13px; }  /* 44px touch target */
+  .tip-btn svg{ width:18px; height:18px; display:block; }
+  .tip-btn:hover, .tip.open .tip-btn{ color:var(--midnight-light); }
+  .tip-btn:focus-visible{ outline:2px solid var(--midnight-light); outline-offset:2px; }
+  .tip-bubble{ position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(calc(-50% + var(--tip-shift, 0px)));
+    width:max-content; max-width:240px; padding:8px 12px; background:var(--midnight); color:#fff; border:1px solid var(--warm-200);
+    border-radius:var(--r-md); font:500 13px/1.45 var(--font-body); text-align:left; letter-spacing:0; text-transform:none;
+    box-shadow:0 4px 12px rgba(15,28,46,.08),0 2px 4px rgba(15,28,46,.04); z-index:1200;
+    opacity:0; visibility:hidden; pointer-events:none; transition:opacity 150ms cubic-bezier(.4,0,.2,1), visibility 150ms; }
+  .tip.open .tip-bubble{ opacity:1; visibility:visible; }
+  @media (prefers-reduced-motion:reduce){ .tip-bubble, .tip-btn{ transition:none; } }
+`;
 function PlanCheck() {
   return (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg>);
 }
@@ -82,7 +157,7 @@ function PricingPlans({ c }) {
               <span className="pp-divider" aria-hidden="true" />
               {p.plus && <p className="pp-plus">{p.plus}</p>}
               <ul className="pp-feats">
-                {p.feats.map((f, i) => (<li key={i}><span className="pp-chk" aria-hidden="true"><PlanCheck /></span>{f}</li>))}
+                {p.feats.map((f, i) => (<li key={i}><span className="pp-chk" aria-hidden="true"><PlanCheck /></span><span><FeatLabel f={f} /></span></li>))}
               </ul>
               <a href={`get-started?plan=${encodeURIComponent(p.plan)}`} className="btn btn-advertiser btn-lg pp-cta">{p.cta} <Arrow /></a>
             </div>
@@ -112,6 +187,7 @@ function PricingPlans({ c }) {
         .pp-feats li{ display:flex; align-items:flex-start; gap:11px; font:400 15px/1.4 var(--font-body); color:var(--warm-800); }
         .pp-chk{ flex:0 0 auto; width:20px; height:20px; margin-top:1px; color:var(--midnight-light); }
         .pp-chk svg{ width:100%; height:100%; display:block; }
+        ${TIP_CSS}
         .pp-cta{ margin-top:26px; width:100%; }
         .pp-rec .pp-cta{ margin-top:26px; }
         .pp-card > .pp-cta{ margin-top:auto; }
@@ -161,7 +237,7 @@ function PricingCompare({ c }) {
             </div>
             {c.rows.map((r, i) => (
               <div className="cmp-row" key={i}>
-                <div className="cmp-c cmp-label">{r[0]}</div>
+                <div className="cmp-c cmp-label"><span><FeatLabel f={r[0]} /></span></div>
                 <div className="cmp-c">{cell(r[1])}</div>
                 <div className={'cmp-c cmp-rec' + (i === c.rows.length - 1 ? ' cmp-rec-last' : '')}>{i === c.rows.length - 1 ? <b>{cell(r[2])}</b> : cell(r[2])}</div>
                 <div className="cmp-c">{cell(r[3])}</div>
