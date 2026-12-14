@@ -40,14 +40,7 @@
           "Access to our network of publishers",
           "Performance dashboard and reports",
           "Self-serve campaign management",
-          [
-            "Buyers2Affiliate Recruitment, managed by our team",
-            "Invites through your own touchpoints, with one-click sign-up"
-          ],
-          [
-            "Buyers2Affiliate Activation, managed by our team",
-            "Onboarding guide, a club group for your brand, and reminders"
-          ],
+          "Buyers2Affiliate recruitment and activation, managed by our team",
           "Dedicated growth consultant"
         ]
       },
@@ -158,19 +151,7 @@
         "Fully managed"
       ],
       [
-        [
-          "Buyers2Affiliate Recruitment",
-          "Invites through your own touchpoints, with one-click sign-up"
-        ],
-        false,
-        true,
-        false
-      ],
-      [
-        [
-          "Buyers2Affiliate Activation",
-          "Onboarding guide, a club group for your brand, and reminders"
-        ],
+        "Buyers2Affiliate recruitment and activation, managed by our team",
         false,
         true,
         false
