@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Publisher Blog | Involve Asia",
+    "description": "Guides, offers and tips for content creators, influencers and affiliate marketers."
+  },
+  "hero": {
+    "tag": "For Publishers",
+    "title": "Publisher Blog",
+    "sub": "Guides, offers and tips for content creators, influencers and affiliate marketers."
+  },
+  "catBar": {
+    "ariaLabel": "Publisher blog categories"
+  },
+  "row": {
+    "seeAll": "See All",
+    "readMore": "Read more",
+    "prev": "Previous {label} posts",
+    "next": "Next {label} posts"
+  },
+  "rows": {
+    "getting-started": {
+      "label": "Getting Started",
+      "title": "Start your affiliate journey as our publisher",
+      "d": "Beginner guides to affiliate marketing, from how it works to where you can share your links.",
+      "posts": [
+        "Where Can You Share Affiliate Links? A Beginner’s Guide",
+        "What is Involve Asia & How We Can Help You Earn Online",
+        "What Is EPC in Affiliate Marketing? A Simple Guide for Beginners",
+        "What Is an Affiliate Creator? (Beginner Guide with Involve Asia)",
+        "What is Affiliate Marketing: Ultimate Guide For Beginners",
+        "What Can or Can’t You Promote with Involve?",
+        "What Are Lazada Affiliate Requirements On Involve Asia?",
+        "What Are Affiliate Sales? (Beginner Guide with Involve Asia)",
+        "What Are Affiliate Programs? (Beginner Guide with Involve Asia)",
+        "What Are Affiliate Products? (Beginner Guide)"
+      ]
+    },
+    "featured-offers": {
+      "label": "Featured Offers",
+      "title": "New to affiliate marketing? Browse our offers",
+      "d": "Explore high-converting affiliate programs you can join today. Discover top campaigns from advertisers like Lazada, Shopee, KKday, and more, all in one place.",
+      "posts": [
+        "Proton VPN Affiliate Program on Involve Asia: How to Earn from Cybersecurity Referrals",
+        "Cleartrip Affiliate Program on Involve Asia: Earn Travel Commissions Worldwide",
+        "Bangkok Airways Affiliate Program on Involve Asia: Earn from Regional Flight Bookings",
+        "IHG Hotels Affiliate Program on Involve Asia: Earn by Promoting World-Class Stays",
+        "Unipin Global Affiliate Program on Involve Asia",
+        "AirAsia Affiliate Program on Involve Asia: Skyrocket Your Travel Content Earnings",
+        "Your Gateway to Global Wholesale: Alibaba Affiliate Program on Involve Asia (Full Guide)",
+        "How To Join Nike Affiliate Program on Involve Asia (Step-by-Step)",
+        "LG Affiliate Program on Involve Asia: How to Earn by Promoting LG Products",
+        "Lululemon Affiliate Program on Involve Asia: Everything You Need to Know"
+      ]
+    },
+    "content-tips": {
+      "label": "Content Tips",
+      "title": "Create better content and earn more",
+      "d": "Boost your affiliate income with proven content strategies. Learn how to promote on TikTok, Facebook, blogs, and more, without sounding like a salesperson.",
+      "posts": [
+        "How to Do Affiliate Marketing Without Followers (Beginner-Friendly Guide)",
+        "Digital Artists in Affiliate Marketing",
+        "Affiliate Marketing vs Influencer Marketing: 5 Things To Consider",
+        "Essential Tips for Booking Travel Products: A Guide for Influencers and Content Creators",
+        "5 Common Mistakes in Affiliate Marketing (And How to Avoid Them)",
+        "What Is Affiliate Content? (Beginner Guide to Earning with Involve Asia)",
+        "How to Make Content for Affiliate Marketing (Beginner-Friendly Guide)",
+        "How to Build Audience Trust for Affiliate Marketing (Proven Strategies for Beginners)",
+        "How to Make Videos for Affiliate Marketing (Beginner-Friendly Guide)",
+        "How to Write a Bio for Affiliate Marketing (Quick Guide)"
+      ]
+    },
+    "success-stories": {
+      "label": "Success Stories",
+      "title": "How affiliates are winning with Involve",
+      "d": "See how other affiliates are growing their income with Involve Asia. Read real stories, strategies, and tips from content creators just like you.",
+      "posts": [
+        "How Wendy Earns Extra Money By Sharing Promo Codes Online",
+        "Partner Success Story: GetPlus’s Affiliate Marketing Success",
+        "How Kenneth Tanaka Makes Money Online From His Tech Passion",
+        "How Philip Made Enough to Run His Website Full-time with Involve",
+        "Jourimanzky: Style to Inspire",
+        "Raiz Invest: Bridging The Gap Between Finance & E-Commerce Marketplace",
+        "Terence Ooi’s Affiliate Journey with Involve Asia",
+        "Flickstree: Path to Affiliate Excellence",
+        "Media Terkini: Keep It Simple With Daily Product Recommendations",
+        "My Weekend Plan: Make Everyday Feel Like Saturday"
+      ]
+    },
+    "fresh": {
+      "label": "Fresh Content",
+      "title": "Fresh content just for our publishers",
+      "d": "Explore our newest content and stay up to date.",
+      "posts": [
+        "Miravia Affiliate Program on Involve Asia – Promote Online Lifestyle Marketplace",
+        "Emergent AI Affiliate Program on Involve Asia – Promote AI App-Building",
+        "Sharaf DG Affiliate Program on Involve Asia – Promote Apple and Non-Apple Products",
+        "TREVO Affiliate Program on Involve Asia: Earn with Car Rental",
+        "Shopee Brazil Affiliate Program on Involve Asia: Promote a Platform that Converts",
+        "CHAGEE Affiliate Program on Involve Asia: Pickup or Delivery",
+        "Coursera Affiliate Program on Involve Asia: Promote Online Courses",
+        "Shopee Food Indonesia Affiliate Program on Involve Asia",
+        "Lancome Affiliate Program on Involve Asia: Earn with Luxury Skincare",
+        "Affiliate Marketing Payment Methods: A Complete Guide"
+      ]
+    }
+  },
+  "categoryLabels": {
+    "featured-offers": "Featured Offers",
+    "getting-started-publishers": "Getting Started",
+    "content-and-promotion-tips": "Content Tips",
+    "success-stories-partners": "Success Stories",
+    "campaigns-and-seasonal-earnings": "Campaigns",
+    "product-and-brand-insights": "Product & Brand Insights",
+    "side-hustles-publishers": "Side Hustles"
+  },
+  "cta": {
+    "title": "Register as an Involve Asia publisher",
+    "sub": "Promote brands you love. Turn your audience or traffic into income.",
+    "label": "Start Earning",
+    "href": "https://app.involve.asia/v2/create-account"
+  }
+}

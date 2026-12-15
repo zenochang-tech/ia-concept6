@@ -43,11 +43,12 @@ LOGO = "media/brand/logo-512.png"
 # the site links to them (menu, footer and homepage Blog links point to the live involve.asia/blog/).
 # To bring one back, remove it here and restore its links.
 # pricing-draft.html: proposed new plans and copy (Dec 2026), for internal review only.
+# publisher-blog.html: rebuilt publisher blog hub (Dec 2026); like blog.html, hidden until the blog moves.
 def is_draft(name):
     name = os.path.basename(name)
     return name in ("traffic-validation.html", "404.html",
                     "blog.html", "bonus-campaign.html", "fast-validation-offers.html",
-                    "pricing-draft.html")
+                    "pricing-draft.html", "publisher-blog.html")
 
 START, END = "<!-- seo:start", "<!-- seo:end -->"
 
