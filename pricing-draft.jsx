@@ -220,6 +220,7 @@ function PricingCompare({ c }) {
             <div className="cmp-row cmp-hrow">
               <div className="cmp-c cmp-label-h">{c.labelHead}</div>
               <div className="cmp-c cmp-plan">
+                <span className="cmp-recbadge cmp-recbadge-ph" aria-hidden="true">{c.recommended}</span>
                 <span className="cmp-plan-name">{st.name}</span>
                 <span className="cmp-plan-price">{st.price}<small>{st.unit}</small></span>
                 <a href={`get-started?plan=${encodeURIComponent(PRICING_PLANS[0].plan)}`} className="btn btn-secondary cmp-cta">{st.cta}</a>
@@ -231,6 +232,7 @@ function PricingCompare({ c }) {
                 <a href={`get-started?plan=${encodeURIComponent(PRICING_PLANS[1].plan)}`} className="btn btn-advertiser cmp-cta">{gr.cta}</a>
               </div>
               <div className="cmp-c cmp-plan">
+                <span className="cmp-recbadge cmp-recbadge-ph" aria-hidden="true">{c.recommended}</span>
                 <span className="cmp-plan-name">{en.name}</span>
                 <span className="cmp-plan-price cmp-custom">{en.price}</span>
                 <a href={`get-started?plan=${encodeURIComponent(PRICING_PLANS[2].plan)}`} className="btn btn-secondary cmp-cta">{en.cta}</a>
@@ -269,7 +271,9 @@ function PricingCompare({ c }) {
         .cmp-plan{ flex-direction:column; align-items:center !important; justify-content:flex-start !important; gap:6px; position:relative; padding-top:30px !important; }
         .cmp-recbadge{ display:inline-block; background:var(--midnight); color:#fff; font:700 11px/1 var(--font-body); letter-spacing:.03em; text-transform:uppercase; padding:6px 12px; border-radius:var(--r-full); margin-bottom:2px; }
         .cmp-plan-name{ font-family:var(--font-display); font-weight:800; font-size:20px; letter-spacing:-.01em; color:var(--warm-900); }
-        .cmp-plan-price{ font-family:var(--font-display); font-weight:800; font-size:26px; line-height:1; letter-spacing:-.02em; color:var(--midnight-light); }
+        .cmp-plan-price{ font-family:var(--font-display); font-weight:800; font-size:26px; line-height:1; letter-spacing:-.02em; color:var(--midnight-light); min-height:26px; display:flex; align-items:baseline; justify-content:center; }
+        /* every plan column keeps an empty badge slot, so names, prices and buttons line up across columns */
+        .cmp-recbadge-ph{ visibility:hidden; width:0; padding-left:0; padding-right:0; overflow:hidden; white-space:nowrap; }
         .cmp-plan-price.cmp-custom{ font-size:24px; }
         .cmp-plan-price small{ font:500 13px/1 var(--font-body); color:#9a938c; margin-left:3px; }
         .cmp-cta{ margin-top:10px; width:100%; max-width:190px; }
@@ -281,7 +285,7 @@ function PricingCompare({ c }) {
         @media (max-width:820px){
           .cmp-scroll{ overflow:visible; }
           .cmp-table{ min-width:0; }
-          .cmp-row{ grid-template-columns:repeat(3,1fr); }
+          .cmp-row{ grid-template-columns:repeat(3,minmax(0,1fr)); }
           .cmp-label{ grid-column:1 / -1; justify-content:flex-start; text-align:left; padding:14px 16px 4px; font:700 14px/1.35 var(--font-body); color:var(--warm-900); }
           .cmp-label-h{ display:none; }
           .cmp-cta{ display:none; }
@@ -290,11 +294,15 @@ function PricingCompare({ c }) {
           .cmp-plan-name{ font-size:14px; }
           .cmp-plan-price{ font-size:18px; }
           .cmp-plan-price.cmp-custom{ font-size:15px; }
+          .cmp-plan-price{ flex-direction:column; align-items:center; min-height:0; }
           .cmp-plan-price small{ font-size:11px; display:block; margin:4px 0 0; white-space:nowrap; }
-          .cmp-recbadge{ font-size:10.5px; padding:4px 8px; margin-bottom:1px; }
+          .cmp-recbadge{ font-size:9.5px; letter-spacing:.02em; padding:4px 7px; margin-bottom:1px; white-space:nowrap; }
           .cmp-c{ padding:9px 8px; font-size:12px; line-height:1.35; }
           .cmp-row:not(.cmp-hrow) .cmp-c{ border-top:none; }
           .cmp-row:not(.cmp-hrow){ border-top:1px solid var(--warm-200); }
+          /* feature label as a small band above its three values, so each row reads as one group */
+          .cmp-row:not(.cmp-hrow) .cmp-label{ background:var(--warm-50); padding:8px 16px; font:700 11px/1.3 var(--font-body); letter-spacing:.05em; text-transform:uppercase; color:var(--warm-600); border-bottom:1px solid var(--warm-200); }
+          .cmp-row:not(.cmp-hrow) .cmp-c:not(.cmp-label){ padding-top:12px; padding-bottom:12px; }
         }
       `}</style>
     </section>
